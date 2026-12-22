@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Assignment</title>
+</head>
+<body>
+    <script>
+        // Assignment 1 if else statement
+        console.log("Assignment 1 if else statement");
+        let isAdmin = false
+        if(isAdmin){
+            console.log("Welcome Back Admin")
+        } else{
+            console.log("Not Admin.")
+        }
+
+        //Assignment 2 if statement
+        console.log("");
+        console.log("Assignment 2 if statement")
+        let isUserAutheticated = true
+        if (isUserAutheticated) {
+            console.log("You are logged in")
+        }
+
+       // Assignment 3 switch statement for days of the week
+        console.log("");
+        console.log("Assignment 3 switch statement for days of the week")
+        let day = 3
+        switch(day){
+            case 1:
+                console.log("Today is Monday")
+                break;
+            case 2:
+                console.log("Today is Tuesday")
+                break;
+            case 3:
+                console.log("Today is Wednesday")
+                break;
+            case 4:
+                console.log("Today is Thursday")
+                break;
+            case 5:
+                console.log("Today is Friday")
+                break;
+            case 6:
+                console.log("Today is Saturday")    
+                break;
+            case 7:
+                console.log("Today is Sunday")
+                break;    
+            default:
+                console.log("Invalid day")
+        }
+
+        // Assignment 4 for loop for chooosing among three roles (user, admin, super admin)
+        console.log("");
+        console.log("Assignment 4 for loop for chooosing among three roles (user, admin, super admin)")
+        let role = "use"
+
+            // if(role === "user"){
+            //     console.log("You are a user")
+            // } else if(role === "admin"){
+            //     console.log("You are an admin")
+            // } else{
+            //     console.log("You are not a user or admin")
+            // }   
+        switch(role){
+            case "user":
+                console.log("You are a user");
+                break;
+            case "admin":
+                console.log("You are an admin");
+                break;
+            case "Super Admin":
+                console.log("You are a Super Admin");
+                break;
+            default:
+                console.log("Invalid Role");
+        } 
+ 
+        //Assignment 5 Greeting based on time of day using while loop
+        console.log("");
+        console.log("Assignment 5 Greeting based on time of day using while loop")
+        let hour = new Date().getHours()
+        let greeting
+        while(hour >= 0 && hour < 24){
+            if(hour < 12){
+                greeting = "Good Morning"
+            } else if(hour < 18){
+                greeting = "Good Afternoon"
+            } else {
+                greeting = "Good Evening"
+            }
+            console.log(greeting)
+            break
+        }
+
+        //Assignment 6 AND operator
+        console.log("");
+        console.log("Assignment 6 AND operator")
+        let age = 20
+        let uCanDrive = true
+        if(age >= 18 && uCanDrive){
+            console.log("You can drive")
+        } else {
+            console.log("You are not allow to drive")
+        }
+
+        //Assignment 7 OR operator
+        console.log("");
+        console.log("Assignment 7 OR operator")
+        let isLoggedIn = true
+        let network = false
+        if(isLoggedIn || network){
+            console.log("You are connected")
+        } else {
+            console.log("You are not connected")
+        }
+
+        //Assignment 8 NOT operator in javascript
+        console.log("");
+        console.log("Assignment 8 NOT operator in javascript")
+        let isUserLoggedIn = false
+        if(!isUserLoggedIn){
+            console.log("You are logged in")
+        } else {
+            console.log("You are  not logged in")
+        }
+
+        //Assignment 9 order status using for loop and if else statement
+        console.log("");
+        console.log("Assignment 9 order status using switch statement")
+        let orderStatus = "delivered"
+            // if(orderStatus === "pending"){
+            //     console.log("Your order is pending")
+            // } else if(orderStatus === "shipped"){
+            //     console.log("Your order is shipped")
+            // } else if(orderStatu === "delivered"){
+            //     console.log("Your order is delivered")
+            // } else{
+            //     console.log("Invalid order status");
+            // }
+
+        switch(orderStatus){
+            case "pending":
+                console.log("Your order is pending");
+                break;
+            case "shipped":
+                console.log("Your order is shipped");
+                break;
+            case "delivered":
+                console.log("Your order is delivered");
+                break;
+            default:
+                console.log("Invalid order status");
+                
+        }
+
+
+    </script>
+</body>
+</html>

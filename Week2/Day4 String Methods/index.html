@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strimg Method</title>
+</head>
+<body>
+    <script>
+        let username = "    saleh musa  "
+        console.log(username.toLowerCase())
+        console.log(username.trim())
+
+
+        let userEmail = "SALEHMUSA1123@EXAMPLE.COM"
+        console.log(userEmail.toLocaleLowerCase())
+
+        let message = "wlecome to javascript"
+        console.log(message.includes("javascript"))
+
+        let fileName = "profile.jpg"
+        console.log(fileName.startsWith("profile"))
+
+         let fileDocument = "document.pdf"
+        console.log(fileDocument.endsWith("pdf"))
+
+        
+        let websiteURL = "edufind.com"
+        if(websiteURL.includes("edufind")){
+            console.log("EduFind Nigeria")
+        }
+
+       let email = "smsaleh112@gmail.com";
+       let suggestedUserName = email.slice(0, -10); 
+       let lang = "javascript"
+        console.log(lang.slice(0, 4))
+       console.log("Suggested username: ", suggestedUserName)
+
+       let msg = "I love Coding, Coding is Fun"
+       console.log(msg.replace("Coding", "JavaScript"))
+       console.log(msg.replaceAll("Coding", "JavaScript"))
+
+       let names = "Dayo.Aisha.Musa"
+       let splitNames = names.split(".")
+       console.log(splitNames[1])
+
+       let subdomain = "www.admin.edufind.com"
+       let domain = subdomain.split(".")
+       console.log(domain[2])
+
+       let firstName = "Saleh"
+       let lastName = "Musa"
+
+       let fullName = firstName.concat(" ", lastName)
+       console.log(fullName)
+
+       let price = 1500.5678
+       console.log(price.toFixed(2))
+
+       let productPrice = "2000"
+    //    console.log(productPrice.toFixed(2))
+       console.log(Number.isNaN(productPrice))
+
+       console.log(Number.isInteger(25))
+       console.log(Number.isInteger(25.5))
+
+       console.log(Math.random())
+       console.log(Math.floor((Math.random() * 10) + 1))
+    </script>
+</body>
+</html>

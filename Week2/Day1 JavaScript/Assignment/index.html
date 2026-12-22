@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//Functions to calculate the area of a rectangle and a circle
+console.log("");
+console.log("Functions to calculate the area of a rectangle and a circle");
+function calculateRectangleArea(length, width) {
+    return length * width;
+}   
+const rectangleArea = calculateRectangleArea(5, 10);
+console.log(`The area of the rectangle is: ${rectangleArea}`);
+
+
+//Function To Check if a Number is Even or Odd
+console.log("");
+console.log("Function To Check if a Number is Even or Odd");
+function checkEvenOdd(number) {
+    if (number % 2 === 0) {
+        console.log(`The number ${number} is even.`);
+    } else {
+        console.log(`The number ${number} is odd.`);
+    }
+}
+checkEvenOdd(4);
+checkEvenOdd(7);
+
+
+// Functions to countdown from 10 to 1 and then display "Happy New Year!" in the console
+console.log("");
+console.log("Functions to countdown from 10 to 1 and then display 'Happy New Year!' in the console");
+function countdown() {
+    let count = 10;
+    const timer = setInterval(() => {
+        console.log(count);
+        count--;
+        if (count < 1) {
+            clearInterval(timer);
+            console.log("Happy New Year!");
+        }
+    }, 1000);
+}
+countdown();
+</script>
+</body>
+</html>

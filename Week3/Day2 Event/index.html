@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="username" placeholder="Enter your name">
+    <p id="output"></p>
+
+    <button id="myButton">Click me</button>
+
+    <ul id="students">
+        <li>Saleh</li>
+        <li>Musa</li>
+        <li>Muhammad</li>
+    </ul>
+    <script>
+        const input = document.querySelector("#username")
+
+        // const output = document.getElementById("output")
+
+        // input.addEventListener("input", function() {
+        //     output.textContent = input.value
+        // });
+
+
+        // const button = document.getElementById("myButton")
+
+        // button.addEventListener("dblclick", () => alert("Button was double Clicked!"));
+        // button.addEventListener("mouseover", () => button.style.padding = "5px");
+        // button.addEventListener("mouseout", () => button.style.padding = "0px");
+
+
+        document.addEventListener("keydown", (event) => {
+            // console.log(event.key)
+           console.log(event.key)
+        })
+
+        // document.addEventListener("keyup", (event) => {
+        //     console.log(event.key)
+        // })
+
+
+        // input.addEventListener("focus", (e) => {
+        //     input.style.border = "5px solid red"
+        //     console.log(e)
+        // });
+
+        //  input.addEventListener("blur", () => {
+        //     input.style.border = "5px solid blue"
+        // });
+
+        const stds = document.getElementById("students");
+        
+
+        stds.addEventListener("click", () => {
+            if (event.target.matches("li")){
+                console.log(event.target.textContent)
+            }
+        })
+    </script>
+</body>
+</html>

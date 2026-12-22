@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout & Flex</title>
+  </head>
+
+  <style>
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .header {
+      background-color: black;
+      color: white;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links ul {
+      display: flex;
+      gap: 10px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      height: 100vh;
+      background-color: azure;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .hero-items {
+      flex: 1 1 100px;
+    }
+  </style>
+  <body>
+    <header class="header">
+      <h3>Logo</h3>
+      <nav class="nav-links">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+        </ul>
+      </nav>
+      Contact Us
+    </header>
+
+    <section class="hero">
+      <div class="hero-items">
+        <h1 style="font-size: 2rem">Welcome to my websites</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repudiandae
+          ea possimus esse ducimus earum accusamus ipsa nihil dolorum!
+          Doloremque quam nemo dicta aperiam necessitatibus! Modi est possimus
+          sunt nam facilis!
+        </p>
+        <button class="hero-btn">Explore</button>
+      </div>
+      <img src="" alt="some-image" />
+    </section>
+  </body>
+</html>

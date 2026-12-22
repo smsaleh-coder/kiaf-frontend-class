@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        /* justify-content: center; */
+        /* align-items: center; */
+        background-color: dodgerblue;
+        padding: 20px;
+        column-gap: 30px;
+        row-gap: 10px;
+    }
+    .grid div {
+        background-color: white;
+        padding: 10px;
+    }
+
+.grid1 {
+       grid-column: 1 / 3;
+       grid-row: 1 / 3;
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .grid1 {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
+}
+</style>
+<body>
+    <div class="grid">
+        <div class="grid1">One</div>
+        <div class="grid2">Two</div>
+        <div class="grid3">Three</div>
+        <div class="grid4">Four</div>
+        <div class="grid5">Five</div>
+        <div class="grid6">Six</div>
+    </div>
+</body>
+</html>
+

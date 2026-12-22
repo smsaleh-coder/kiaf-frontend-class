@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1>My Website</h1>
+  <p id="p">This is a static paragraph.</p>
+  
+    <script>
+        // JavaScript code can be added here
+    document.getElementById("p").innerHTML = "This is a dynamic paragraph added using JavaScript.";
+    console.log("Hello, World!");
+
+    //Naming Conventions
+    // camelCase
+    // PascalCase
+    // snake_case
+    // kebab-case
+    let myVariable = "Hello, World!";
+    console.log(myVariable);
+    const thisIsAString = "This is a string";
+    const thisIsANumber = 42;
+    const thisIsABoolean = true;
+    let u;
+    let myName = "Saleh";
+
+    const myBio = `My name is ${myName}, I am a web developer.`;
+    console.log(myBio);
+
+    //DRY Principle - Don't Repeat Yourself
+    function greet(name){
+        console.log(`Hello, ${name}!`);
+    }
+    greet("Saleh");
+    greet("Ali");
+
+    function addNumbers(a, b){
+        return a + b;
+    }
+    console.log(addNumbers(5, 10));
+
+    //Arrow Functions
+    const add = (a, b) => a + b;
+    console.log(add(5, 10));
+    </script>
+</body>
+</html>

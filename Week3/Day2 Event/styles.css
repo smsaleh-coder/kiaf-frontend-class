@@ -1,0 +1,33 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+padding: 30px;
+}
+.container {
+max-width: 500px;
+margin: auto;
+background: white;
+padding: 25px;
+border-radius: 10px;
+}
+input {
+padding: 12px;
+width: 65%;
+}
+button {
+padding: 12px;
+cursor: pointer;
+background: blue;
+color: white;
+border: none;
+}
+li {
+padding: 12px;
+margin-top: 10px;
+background: #eee;
+display: flex;
+justify-content: space-between;
+}
+.delete {
+background: red;
+}

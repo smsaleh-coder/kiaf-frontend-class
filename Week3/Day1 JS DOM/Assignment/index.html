@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+    <script>
+
+    const numbers = [2, 3, 4, 5, 1];
+    numbers.sort((a, b) => a - b)
+
+    // join
+    const each = numbers.join(", ");
+
+    console.log(each)
+
+    // map   
+    const doubled = numbers.map(number => number * 2);
+    console.log(doubled); 
+
+    // filter
+    const evenNumbers = numbers.filter(number => number % 2 === 0);
+    console.log(evenNumbers);
+
+    // find
+    const firstEven = numbers.find(number => number % 2 === 0);
+    console.log(firstEven); 
+
+    // reduce
+    const sum = numbers.reduce((sum, number) =>  sum += number, 0);
+    console.log(sum)
+
+
+    //Students Object List
+    const students = [
+        {
+            name : "Saleh Musa Saleh",
+            courses: ["HTML", "CSS", "JavaScript", "React", "TypeScript"],
+            hasLaptop: true
+        },
+        {
+            name : "Abdurrahman Mukhtar",
+            courses: ["CSS", "JavaScript", "TypeScript"],
+            hasLaptop: true
+        },
+        {
+            name : "Aliyu Muhammad",
+            courses: ["HTML", "CSS", "React"],
+            hasLaptop: true
+        },
+        {
+            name : "Kalil Ibrahim",
+            courses: ["HTML", "TypeScript"],
+            hasLaptop: true
+        }
+
+    ];
+
+    console.log(students)
+
+    // Map Method
+    // Students.
+    console.log("")
+    console.log("***** Map Method *****")
+    console.log("Students name with their Courses:")
+
+    const studentsWithTheirCourses = students.map(student => {
+        return student.name + ": (" + student.courses.join(", ") + ")";
+    })
+    for (i = 0; i < studentsWithTheirCourses.length; i++){
+        console.log(" " + (i + 1) + ". " + studentsWithTheirCourses[i]);
+    }
+
+
+    // Filter Method
+    // Students That offer HTML.
+    console.log("")
+    console.log("")
+    console.log("***** Filter Method *****")
+    console.log("Students That offer HTML:")
+    const studentThatOfferHTML = students.filter(student => {
+        return student.courses.includes("HTML")
+    })
+
+    for(i = 0; i < studentThatOfferHTML.length; i++){
+        console.log(" " + (i + 1) + ". " + studentThatOfferHTML[i].name);
+    }
+
+
+    // Students That offer CSS.
+    console.log("")
+    console.log("Students That offer CSS:")
+    const studentThatOfferCSS = students.filter(student => {
+        return student.courses.includes("CSS")
+    })
+
+    for(i = 0; i < studentThatOfferCSS.length; i++){
+        console.log(" " + (i + 1) + ". " + studentThatOfferCSS[i].name);
+    }
+
+
+    // Students That offer JavaScript.
+    console.log("")
+    console.log("Students That offer JavaScript:")
+    const studentThatOfferJS = students.filter(student => {
+        return student.courses.includes("JavaScript")
+    })
+
+    for(i = 0; i < studentThatOfferJS.length; i++){
+        console.log(" " + (i + 1) + ". " + studentThatOfferJS[i].name);
+    }
+
+
+    // Students That offer React.
+    console.log("")
+    console.log("Students That offer React:")
+    const studentThatOfferReact = students.filter(student => {
+        return student.courses.includes("React")
+    })
+
+    for(i = 0; i < studentThatOfferReact.length; i++){
+        console.log(" " + (i + 1) + ". " + studentThatOfferReact[i].name);
+    }
+
+    // Students That offer TypeScript.
+    console.log("")
+    console.log("Students That offer TypeScript:")
+    const studentThatOfferTS = students.filter(student => {
+        return student.courses.includes("TypeScript")
+    })
+
+    for(i = 0; i < studentThatOfferTS.length; i++){
+        console.log(" " + (i + 1) + ". " + studentThatOfferTS[i].name);
+    }
+
+
+    // Find Method
+    // Student That offer All Courses.
+    console.log("")
+    console.log("")
+    console.log("***** Find Method *****")
+    console.log("Student That offer all the Courses:")
+    const studentThatOfferAll = students.find(student => {
+        return student.courses.includes("HTML") && 
+        student.courses.includes("CSS") && 
+        student.courses.includes("JavaScript") &&
+        student.courses.includes("React") &&
+        student.courses.includes("TypeScript");
+    })
+
+    console.log(" 1. " + studentThatOfferAll.name);
+
+    </script>
+</body>
+</html>

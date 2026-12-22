@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function downloadFile(url, onDone){
+        //     console.log("Downloading " + url+ "...");
+        //     setTimeout(() => {
+        //         onDone("file contents of " + url);
+            
+        //     }, 2000);
+        // }
+
+        function wait(ms){
+            return new Promise(resolve => setTimeout(resolve, ms))
+        }
+
+        async function makeTea(){
+            console.log("Boiling Water...")
+            await wait(2000)
+            console.log("Pour Water, add tea bag...")
+            await wait(1000)
+            console.log("Tea is Ready")
+        }
+
+        makeTea()
+        console.log("Meanwhile, I check my phone")
+
+        async ()=>{
+            try {
+                
+            } catch (error) {
+                
+            } finally{
+                
+            }
+        }
+
+        // downloadFile("report.pdf", data => console.log("Got:", data));
+        // console.log("I keep working while it downloads")
+    </script> 
+</body>
+</html>

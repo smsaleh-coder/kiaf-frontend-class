@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condition in JS</title>
+</head>
+<body>
+    <script>
+        // Condition in Javascript checks either something is true or false. 
+        let isAdmin = false
+        if(isAdmin){
+            console.log("Welcome Back Admin")
+        } else{
+            console.log("Not Admin.")
+        }
+
+        let isUserAutheticated = true
+        if (isUserAutheticated) {
+            console.log("You are logged in")
+        }
+
+        let canDrive = 12 //false
+        if(canDrive >= 18){
+            console.log("You are allow to drive")
+        } else{
+            console.log("You are not allow to drive")
+        } 
+
+        let score = 50
+
+        if(score >= 80){
+            console.log("Grade A")
+        }
+        else if(score >= 70){
+            console.log("Grade B")
+        }
+        else if(score >= 60){
+            console.log("Grade C")
+        }
+        else if(score >= 50){
+            console.log("Grade D")
+        }
+        else{
+            console.log("Grade F")
+        }
+
+        let userName = "SM Saleh"
+
+        if(userName === "Saleh") {
+            console.log("Welcome back user!")
+        } else if (userName === "SM"){
+            console.log("Welcome back user")
+        } else if (userName === "SM saleh") {
+            console.log("Wrong username")
+        } else if (userName === "SM Saleh") {
+            console.log("Welcome back SM Saleh")
+        }
+
+      let isUser = false
+      let greet = isUser ? "Good Afternoon" : "Good Evening"
+      console.log(greet)
+
+        let age = 18
+        let uCanDrive = false
+         if(age >=18 && uCanDrive){
+            console.log("You can drive")
+         }
+
+         let isLoggedIn = true
+        let network = false
+
+        // if(isLoggedIn && network){
+        //         console.log("Welcome Back User.")
+        // } else {
+        //     console.log("Navigate landing Page")
+        // }
+
+        let u = isLoggedIn && network ? "Yes" : "no"
+        console.log(u)
+
+        for(let i = 1; i<=5; i++){
+            console.log(i)
+        }
+
+       let students = ["Dayo", "Aisha", "Musa", "John"];
+       console.log(students.length)
+
+       for (let i = 0; i < students.length; i++){
+        console.log(students[i])
+       }
+    //    console.log(students[i])
+
+//     let count = 1
+//      while(count <=10){
+//         console.log(count)
+//         count++
+//      }
+
+//    do {
+//     console.log(count)
+//         count++ 
+//    }
+//    while(count < 10)
+let count = 10;
+while(count < 5){
+    console.log("While Loop");
+}
+
+do {
+    console.log("Do While Loop");
+} while(count < 5)
+
+
+
+    </script>
+
+
+</body>
+</html>

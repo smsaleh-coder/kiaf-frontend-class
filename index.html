@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Daily Inspiration: Quote and Profile Cards</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+<h1>Daily Inspiration</h1>
+<p>A random quote and a random person, loaded live from FreeAPI.</p>
+</header>
+
+<!-- Controls: each button demonstrates a different async technique -->
+<section class="controls">
+<button id="btn-quote">New quote</button>
+
+<button id="btn-user">New person</button>
+    <button id="btn-both" class="primary">Load both (Promise.all)</button>
+    <button id="btn-settled">Load both safely (allSettled)</button>
+  </section>
+
+  <main class="grid">
+    <!-- Quote card -->
+    <article class="card" id="quote-card">
+      <h2>Quote of the moment</h2>
+      <div class="card-body" id="quote-body">
+        <p class="muted">Press "New quote" to begin.</p>
+      </div>
+      <div class="card-actions">
+        <button id="btn-copy" disabled>Copy</button>
+        <button id="btn-save" disabled>Save to favourites</button>
+      </div>
+    </article>
+
+<!-- Profile card -->
+    <article class="card" id="user-card">
+      <h2>Meet someone new</h2>
+      <div class="card-body" id="user-body">
+        <p class="muted">Press "New person" to begin.</p>
+      </div>
+    </article>
+
+    <!-- Favourites (localStorage) -->
+    <article class="card">
+      <h2>Favourite quotes <span class="count" id="fav-count">0</span></h2>
+      <ul class="favourites" id="fav-list"></ul>
+      <button id="btn-clear" class="link">Clear favourites</button>
+    </article>
+
+    <!-- Debug log -->
+<article class="card">
+      <h2>Async log</h2>
+      <ol class="log" id="log"></ol>
+    </article>
+  </main>
+
+  <footer class="footer">Data: FreeAPI (api.freeapi.app)</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array & Object</title>
+</head>
+<body>
+    <script>
+
+    // Program to display Transaction history
+    console.log("")
+    console.log("*** Program to display Transaction history ***");
+    const transactions = [
+    {
+        id: 1,
+        type: "Deposit",
+        amount: 5000,
+        date: "2026-12-10",
+        status: "Successful"
+    },
+    {
+        id: 2,
+        type: "Withdrawal",
+        amount: 2000,
+        date: "2026-12-11",
+        status: "Successful"
+    },
+    {
+        id: 3,
+        type: "Transfer",
+        amount: 1500,
+        date: "2026-12-12",
+        status: "Pending"
+    },
+    {
+        id: 4,
+        type: "Deposit",
+        amount: 10000,
+        date: "2026-12-13",
+        status: "Successful"
+    }
+];
+     transactions.forEach(transaction => {
+        console.log(`ID: ${transaction.id}`);
+        console.log(`Type: ${transaction.type}`) ;
+        console.log(`Amount: ₦${transaction.amount}`);           
+        console.log(`Date: ${transaction.date}`)          
+        console.log(`Status: ${transaction.status}`)  
+        console.log("-------------------");
+        console.log("")
+        });
+
+
+    // Program to display Student information
+    console.log("")
+    console.log("")
+    console.log("*** Program to display Student information ***")
+    const students = [
+    {
+        id: 1,
+        name: "Saleh Musa Saleh",
+        courses: ["HTML", "CSS", "JavaScript"],
+        age: 22,
+        school: "Sule Lamido University Kafin Hausa"
+    },
+    {
+        id: 2,
+        name: "Ahmed Ibrahim",
+        courses: ["Python", "Java", "PHP"],
+        age: 24,
+        school: "Bayero University Kano"
+    },
+    {
+        id: 3,
+        name: "Aisha Mohammed",
+        courses: ["React", "Bootstrap", "JavaScript"],
+        age: 21,
+        school: "Federal University Dutse"
+    }
+];
+
+    students.forEach(function(student) {
+        console.log(`Student ID: ${student.id}`);
+        console.log(`Name: ${student.name}`);
+        console.log(`Courses: ${student.courses.join(", ")}`);
+        console.log(`Age: ${student.age}`);
+        console.log(`School: ${student.school}`);
+        console.log("----------------------");
+        console.log("")
+    });
+
+
+//    const young_STD = students.filter( (student) => {
+//        return (student.age < 22);
+//     })
+
+//     console.log(young_STD)
+
+    </script>
+</body>
+</html>

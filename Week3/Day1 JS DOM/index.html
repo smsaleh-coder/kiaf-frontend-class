@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML DOM</title>
+</head>
+<style>
+    .style{
+        background-color: gray;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: blue;
+        padding: 10px;
+        margin: 0;
+    }
+
+    .dark-mode {
+        background-color: black;
+        color: white;
+    }
+
+    button{
+        cursor: pointer;
+        padding: 5px;
+        font-weight: bold;
+    }
+</style>
+<body>
+
+    <div s>
+         <h1 id="h1" class="heading">Heading one</h1>
+    <h2 id="h2" class="heading">Heading two</h2>
+    <h3 id="h3" class="heading">Heading three</h3>
+    <h4 id="h4" class="heading">Heading four</h4>
+    <h5 id="h5" class="heading">Heading five</h5>
+    <h6 id="h6" class="heading">Heading six</h6>
+    <button>Toggle Mode</button>
+    </div>
+   
+    <script>
+
+        const heading = document.querySelector("#h1")
+
+        const button = document.querySelector("button")
+
+        heading.classList.add("style")
+
+
+     
+
+        button.addEventListener("click", () => {
+
+        const body = document.querySelector("body")
+           body.classList.toggle("dark-mode")
+        })
+        
+        console.log(document.getElementById("h1").innerHTML)
+        console.log("")
+        console.log(document.getElementsByClassName("heading")[4].innerHTML)
+        console.log("")
+        console.log(document.querySelector("#h5").innerHTML)
+        console.log("")
+        console.log(document.querySelectorAll(".heading")[5].innerHTML);
+
+
+    </script>
+
+    //map filter find
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Assignment</title>
+</head>
+<body>
+    <script>
+        // Practical 1
+        console.log("Practical 1 Student Grading system")
+        let score = 70;
+        if (score >= 0 && score <= 100) {
+            if (score >= 80){
+                console.log("Grade: A");
+            }
+            else if (score >= 70){
+                console.log("Grade: B");
+            }
+             else if (score >= 60){
+                console.log("Grade: C");
+            }
+             else if (score >= 50){
+                console.log("Grade: D");
+            }
+             else{
+                console.log("Grade: F");
+            }
+             
+        } else{
+            console.log("Score Must be between 0 - 100");
+        }
+
+
+        // Practical 2
+        console.log("")
+        console.log("Practical 2 Number Counting")
+        console.log("Program to print Even Numbers between 1 - 20");
+        for (let i = 1; i <= 20; i++){
+            if(i %2 == 0){
+                console.log(`${i} is Even`);
+            }
+        }
+
+        console.log("")
+        console.log("Program to print Odd Numbers between 1 - 20");
+        for (let i = 1; i <= 20; i++){
+            if(i %2 != 0){
+                console.log(`${i} is Odd`);
+            }
+        }
+
+        console.log("")
+        console.log("Program to Sum numbers from 1 - 20");
+        let sum = 0;
+        for (let i = 1; i <= 20; i++){
+            sum += i;
+        }
+
+        console.log(`The Summation From 1 - 20 is: ${sum}`);
+
+
+        // Practical 3
+        console.log("")
+        console.log("Practical 3 username Cleaner")
+        let username = "    SmSalEh@123  ";
+        let cleanedUsername = username.trim().toLowerCase();
+        let usernameLength = cleanedUsername.length;
+
+        console.log(`The username is: ${cleanedUsername}`);
+        console.log(`The username has ${usernameLength} characters.`)
+
+
+        // Practical 4
+        console.log("")
+        console.log("Practical 4 Simple Price calculator");
+         let price = "2500"
+         let quantity = "3"
+
+         price = parseFloat(price)
+         quantity = Number(quantity)
+
+         let total = price * quantity
+
+         console.log(`Total price: $${total}`)
+
+
+         // Practical 5
+        console.log("")
+        console.log("Practical 5 Simple login checker");
+
+        let userName = "admin";
+        let password = "123456"
+
+        if (userName == "admin"  && password == "12345"){
+            console.log("Admin Login Successful");
+        }
+        else{
+            console.log("Invalid username or password");
+        }
+
+
+
+    </script>
+</body>
+</html>
