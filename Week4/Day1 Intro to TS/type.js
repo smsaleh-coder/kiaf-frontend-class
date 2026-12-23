@@ -1,0 +1,12 @@
+var studentName = "Saleh";
+var age = 22;
+var isRegistered = true;
+console.log(studentName);
+console.log(age);
+console.log(isRegistered);
+var product = "Laptop";
+var price = 500000;
+var quantity = 2;
+var total = price * quantity;
+console.log("Product:", product);
+console.log("Total:", total);
